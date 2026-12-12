@@ -21,7 +21,7 @@ AI solution architecture and cloud platforms on Google Cloud.
 | Certifications & awards | Google Cloud, AWS and HashiCorp certifications; five awards |
 | Career Journey | Timeline from Real Image (2011) to Cognizant, rendered from `data/experience.json` |
 | Featured Projects | Case studies with a TL;DR, approach, architecture, trade-offs and outcomes |
-| AI Lab | Personal experiments: local LLMs, agents, open-model evaluations |
+| AI Lab | Personal builds and experiments: ApplyPilot (ATS-aware resume tooling), JobScout (an OpenBot agent that shortlists matching LinkedIn jobs daily), Local AI Lab, open-model evaluations |
 | Dory | A small chatbot fish that answers questions about Hari from the portfolio's own facts |
 
 ---
