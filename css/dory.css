@@ -801,3 +801,89 @@
         transition: none;
     }
 }
+
+/* --------------------------------------------------------------------------
+   Leave a note — standalone dialog (header button and Dory's ✎)
+   -------------------------------------------------------------------------- */
+
+.note-dialog {
+    width: min(440px, calc(100vw - 2rem));
+    max-height: calc(100dvh - 2rem);
+    margin: auto;
+    padding: 0;
+    overflow: auto;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: 0 24px 64px rgba(0, 0, 0, .55);
+}
+
+.note-dialog[open] {
+    animation: dory-pop .22s ease-out;
+}
+
+.note-dialog::backdrop {
+    background: rgba(2, 6, 23, .7);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+}
+
+.note-dialog .note-panel {
+    display: flex;
+    gap: .8rem;
+    margin: 0;
+    padding: 1.25rem 1.35rem 1.35rem;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+}
+
+.note-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.note-head h2 {
+    font-size: var(--step-1);
+}
+
+.note-intro {
+    color: var(--text-secondary);
+    font-size: var(--step--1);
+}
+
+.note-dialog .dory-note label span {
+    font-size: .8rem;
+}
+
+.note-dialog .dory-note input,
+.note-dialog .dory-note textarea {
+    padding: .65rem .8rem;
+}
+
+.note-status {
+    color: var(--accent-light);
+    font-size: var(--step--1);
+}
+
+.note-status.is-error {
+    color: #f87171;
+}
+
+.dory-note-submit:disabled {
+    opacity: .6;
+    cursor: progress;
+    transform: none;
+}
+
+.note-panel.is-sent .dory-note-actions {
+    display: none;
+}
+
+.note-panel.is-sent label,
+.note-panel.is-sent .note-intro {
+    display: none;
+}

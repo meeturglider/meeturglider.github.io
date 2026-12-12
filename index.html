@@ -685,33 +685,6 @@
 
         <div class="dory-log" id="doryLog" aria-live="polite"></div>
 
-        <form class="dory-note" id="doryNoteCard" hidden>
-
-            <span class="dory-note-title">Leave a note for Hari</span>
-
-            <label>
-                <span>Your name</span>
-                <input id="noteName" type="text" maxlength="80" autocomplete="name" required>
-            </label>
-
-            <label>
-                <span>Company <em>(optional)</em></span>
-                <input id="noteCompany" type="text" maxlength="120" autocomplete="off">
-            </label>
-
-            <label>
-                <span>Note</span>
-                <textarea id="noteText" rows="3" maxlength="2000" required
-                    placeholder="Say hi, or ask anything…"></textarea>
-            </label>
-
-            <div class="dory-note-actions">
-                <button class="dory-note-cancel" id="noteCancel" type="button">Cancel</button>
-                <button class="dory-note-submit" type="submit">Send note</button>
-            </div>
-
-        </form>
-
         <form class="dory-form" id="doryForm">
 
             <input
@@ -732,6 +705,47 @@
                 </svg>
 
             </button>
+
+        </form>
+
+    </dialog>
+
+    <!-- Leave a note (opened from the header button and from Dory's ✎) -->
+
+    <dialog class="note-dialog" id="noteDialog" aria-labelledby="noteDialogTitle">
+
+        <form class="dory-note note-panel" id="noteForm">
+
+            <div class="note-head">
+                <h2 id="noteDialogTitle">Leave a note for Hari</h2>
+                <button class="dory-close" id="noteClose" type="button"
+                    aria-label="Close">&times;</button>
+            </div>
+
+            <p class="note-intro">Hari reads every note personally. Only he can see what you send.</p>
+
+            <label>
+                <span>Your name</span>
+                <input id="noteName" type="text" maxlength="80" autocomplete="name" required>
+            </label>
+
+            <label>
+                <span>Company <em>(optional)</em></span>
+                <input id="noteCompany" type="text" maxlength="120" autocomplete="organization">
+            </label>
+
+            <label>
+                <span>Note</span>
+                <textarea id="noteText" rows="4" maxlength="2000" required
+                    placeholder="Say hi, or ask anything…"></textarea>
+            </label>
+
+            <p class="note-status" id="noteStatus" role="status" hidden></p>
+
+            <div class="dory-note-actions">
+                <button class="dory-note-cancel" id="noteCancel" type="button">Cancel</button>
+                <button class="dory-note-submit" id="noteSubmit" type="submit">Send note</button>
+            </div>
 
         </form>
 

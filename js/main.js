@@ -6,6 +6,7 @@
 
 import { initNav, initHeaderState, initScrollSpy, initReveal, initYear, revealWithin } from "./ui.js";
 import { initDory } from "./dory.js";
+import { initNoteDialog } from "./note.js";
 import { ExperienceRenderer } from "./experience.js";
 import { ProjectsRenderer } from "./projects.js";
 
@@ -14,6 +15,7 @@ initHeaderState();
 initScrollSpy();
 initReveal();
 initYear();
+initNoteDialog();
 initDory();
 
 const experience = new ExperienceRenderer("data/experience.json", "timeline");

@@ -10,6 +10,7 @@
  */
 
 import { el, loadJSON } from "./dom.js";
+import { openNoteDialog } from "./note.js";
 
 /* ------------------------------------------------------------------ */
 /* Configuration                                                       */
@@ -272,11 +273,6 @@ export function initDory() {
     const input = document.getElementById("doryInput");
     const log = document.getElementById("doryLog");
     const noteBtn = document.getElementById("doryNote");
-    const noteCard = document.getElementById("doryNoteCard");
-    const noteName = document.getElementById("noteName");
-    const noteCompany = document.getElementById("noteCompany");
-    const noteText = document.getElementById("noteText");
-    const noteCancel = document.getElementById("noteCancel");
 
     if (!chat || !form || !input || !log) return;
 
@@ -330,61 +326,11 @@ export function initDory() {
     launcher?.addEventListener("click", open);
     closeBtn?.addEventListener("click", () => chat.close());
 
-    noteBtn?.addEventListener("click", toggleNote);
-
-    /* Header "Leave a note" button: open Dory with the note form showing. */
-    document.getElementById("headerNote")?.addEventListener("click", () => {
-        if (!chat.open) open();
-        if (noteCard) {
-            noteCard.hidden = false;
-            noteText?.focus();
-        }
+    /* ✎ in the chat header: hand over to the standalone note dialog. */
+    noteBtn?.addEventListener("click", () => {
+        chat.close();
+        openNoteDialog();
     });
-
-    if (noteCancel) noteCancel.addEventListener("click", () => { hideNote(); });
-
-    if (noteCard) {
-        noteCard.addEventListener("submit", async (event) => {
-            event.preventDefault();
-            const name = noteName.value.trim();
-            const note = noteText.value.trim();
-            if (!name) { noteName.value = ""; noteName.focus(); return; }
-            if (!note) { noteText.focus(); return; }
-
-            const sent = window.__tracker
-                ? await window.__tracker.postNote({
-                    name: name,
-                    company: noteCompany.value.trim() || null,
-                    note: note
-                })
-                : false;
-
-            if (sent) {
-                hideNote();
-                noteName.value = "";
-                noteCompany.value = "";
-                noteText.value = "";
-                addMessage(log, "dory", "Thanks! Hari reads every note 💙");
-                scheduleChatFade();
-            } else {
-                addMessage(log, "dory", "Heads up — your note didn't reach Hari. You can try again in a moment.");
-            }
-        });
-    }
-
-    function toggleNote() {
-        if (!noteCard) return;
-        if (noteCard.hidden) {
-            noteCard.hidden = false;
-            noteText?.focus();
-        } else {
-            hideNote();
-        }
-    }
-
-    function hideNote() {
-        if (noteCard) noteCard.hidden = true;
-    }
 
     chat.addEventListener("click", (event) => {
         if (event.target === chat) chat.close();
@@ -392,7 +338,6 @@ export function initDory() {
 
     chat.addEventListener("close", () => {
         input.value = "";
-        hideNote();
         lastFocus?.focus?.();
     });
 
