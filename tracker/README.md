@@ -1,5 +1,8 @@
 # hari-tracker
 
+Also serves as the proxy for Dory's AI answers (`POST /chat`), so the Groq API
+key lives only in the worker and never reaches the browser.
+
 Anonymous visit tracker + guestbook notes for `hari.is-a.dev`, deployed as a
 Cloudflare Worker. The site pings `POST /hit` on load (with a `vid` first-party
 cookie for returning-visitor detection); Dory's "✎ Leave a note" sends
@@ -24,7 +27,10 @@ npx wrangler kv namespace create HITS
 # 3. Protect the /admin dashboard - choose any long random string
 npx wrangler secret put ADMIN_KEY
 
-# 4. Ship it
+# 4. Groq key for Dory's /chat proxy
+npx wrangler secret put GROQ_API_KEY
+
+# 5. Ship it
 npm run deploy
 ```
 
@@ -80,7 +86,23 @@ For local runs, create `tracker/.dev.vars` (git-ignored) with:
 |--------|---------|--------------------------------------------------|
 | POST   | `/hit`  | Record a visit (vid, referrer, page, tz)         |
 | POST   | `/note` | Guestbook note (vid, name?, company?, note)       |
+| POST   | `/chat` | Dory answer: `{question, ids}` → `{answer}`. Rate-limited per IP |
 | GET    | `/admin` | Password-protected dashboard (`?key=ADMIN_KEY`) |
+
+## Dory chat proxy
+
+The browser does the retrieval and sends only the question (max 280 chars)
+and the ids of up to 4 matching passages. The worker looks the ids up in the
+site's published `data/dory-knowledge.json` (edge-cached for 10 minutes),
+adds its own system prompt, and calls Groq. Requests with unknown ids are
+rejected, so the endpoint cannot be used as a general-purpose LLM. The
+`CHAT_LIMITER` binding in `wrangler.toml` caps each IP at 6 requests per
+minute. Any failure makes Dory fall back to showing the passages verbatim.
+
+For local testing, add `GROQ_API_KEY=...` to `.dev.vars`, optionally set
+`KNOWLEDGE_URL` to a locally served copy of the knowledge file, then in the
+browser console on the local site:
+`localStorage.setItem("doryEndpoint", "http://localhost:8787/chat")`.
 
 CORS is allowed only for `https://hari.is-a.dev` (plus localhost for testing);
 `/admin` is not CORS-enabled.
