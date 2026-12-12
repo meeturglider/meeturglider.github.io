@@ -2,48 +2,50 @@
   {
     "id": 1,
     "current": true,
-    "year": "Jul 2025 - Present",
+    "year": "Aug 2024 - Present",
     "company": "Cognizant Technology Solutions",
     "logo": "assets/logos/cognizant.svg",
     "role": "Senior Cloud Architect",
     "location": "Hyderabad, India",
 
-    "impact": "Leading AI-driven GCP cloud transformation by designing enterprise applications built using Google Cloud, Vertex AI and Gemini to automate support operations — projected impact across the portfolio: 20% support-productivity gain and 10% reduction in consult rates.",
+    "impact": "Leads the engineering pod and owns end-to-end AI solution architecture for Google-sponsored initiatives: business problem, solution strategy, LLM and technology selection, RAG and agentic workflow design, integrations, cloud infrastructure, security and scale.",
 
     "highlights": [
-      "Leading the Transformation team infusing AI into support workflows",
-      "Projected 20% support-productivity gain and 10% fewer consult-rate cases via query deflection",
-      "Built secure coding sandbox labs for hands-on technical assessment",
-      "Transformation Spot Achiever — Cognizant award"
+      "Moved in April 2025 from cloud architecture into AI solution architecture and engineering leadership",
+      "Delivered CORE to production: caught 26 of 124 interview-cleared candidates as unsuitable before onboarding and cut training from 8 to 6 weeks (25%)",
+      "Engages Google VMO business sponsors, taking each initiative through BRDs and Technical Design documents to solution approval",
+      "Cross-site delivery synergy lead for India, Romania and Israel for about six months",
+      "Transformation Spot Achiever and Raising the Bar (Above and Beyond) — Cognizant awards"
     ],
 
     "projects": [
       {
-        "name": "Digital SME",
+        "name": "CORE Assessment Platform (Production)",
         "highlights": [
-          "Intelligent knowledge base grounded in RAG over the Golden dataset",
-          "Gemini Enterprise troubleshooting chatbot for Support Engineers",
-          "Customer prioritization engine flagging high-risk accounts pre-escalation",
-          "Automated case-review pipeline replacing manual smoky-case reviews"
+          "Practical technical assessment in live environments, used as a pre-onboarding quality gate",
+          "Identified 26 of 124 interview-cleared candidates as unsuitable before project onboarding",
+          "Reduced training from 8 weeks to 6 weeks (25%) and improved technical delivery quality"
         ]
       },
       {
-        "name": "C.O.R.E Assessment Platform",
+        "name": "Digital SME (PoC)",
         "highlights": [
-          "Secure sandbox labs for Linux, Java and Python with self-destruct on completion",
-          "Adaptive MCQ, contextual and sandbox assessments with basic proctoring",
-          "Behavioral analytics",
-          "AI-powered assessment reports",
-          "Projected: 60% improvement in quality hiring"
+          "Proactive intelligence workflow for Support Engineers, grounded in RAG over the Golden dataset",
+          "Customer prioritization engine flagging high-risk accounts pre-escalation"
         ]
       },
       {
-        "name": "Elevate 360",
+        "name": "E360 — LLM Performance Intelligence (PoC)",
         "highlights": [
           "LLM-powered performance dashboard with proactive anomaly detection",
-          "Real-time alerts on sensitive cases to prevent escalations",
-          "Scorecard analysis, personalised coaching recommendations and automated reports",
-          "Role-based views for TSR / SME / Lead across sites and specialisations"
+          "Scorecard analysis, personalised coaching recommendations and automated reports"
+        ]
+      },
+      {
+        "name": "AI Technical Interviewer (PoC)",
+        "highlights": [
+          "Live voice-and-video technical interviews on the Gemini Multimodal Live API",
+          "On-device proctoring and structured, validated scorecards"
         ]
       }
     ],
@@ -52,93 +54,58 @@
       "Google Cloud",
       "Vertex AI",
       "Gemini",
+      "Google ADK",
+      "Agent Builder",
+      "RAG",
       "FastAPI",
-      "Cloud Run",
-      "Terraform",
       "Python",
-      "Docker",
+      "BigQuery",
       "PostgreSQL",
-      "Angular"
+      "Angular",
+      "Docker"
     ]
   },
 
   {
     "id": 2,
     "current": false,
-    "year": "Aug 2024 - Jul 2025",
-    "company": "Cognizant Technology Solutions",
-    "logo": "assets/logos/cognizant.svg",
-    "role": "Senior Cloud Manager",
-    "location": "Hyderabad, India",
-
-    "impact": "Led global Google Cloud operations across India and Europe while driving AI adoption, automation initiatives and operational excellence.",
-
-    "highlights": [
-      "Completed merger of GCP operations uniting teams across Romania and Israel",
-      "Led Google Cloud operations across India and Europe",
-      "Created AI transformation initiatives",
-      "Raising the Bar — above and beyond, Cognizant award"
-    ],
-
-    "projects": [
-      {
-        "name": "Global GCP Operations",
-        "highlights": [
-          "Unified two operating models after a merger",
-          "AI-assisted triage for recurring incident classes"
-        ]
-      }
-    ],
-
-    "technologies": [
-      "Google Cloud",
-      "Operations",
-      "Leadership",
-      "Automation",
-      "AI"
-    ]
-  },
-
-  {
-    "id": 3,
-    "current": false,
     "year": "Oct 2021 - Aug 2024",
-    "company": "Google Operations Center",
+    "company": "Google Operations Center (Alphabet)",
     "logo": "assets/logos/google.svg",
     "role": "Technical Lead",
     "location": "Hyderabad, India",
 
-    "impact": "Led Google Cloud Tech Support teams that assist Google's enterprise cloud customers with security, architecture and automation initiatives.",
+    "impact": "Owned delivery operations for Google Cloud Platform technical support and helped lift the operation from Silver to Platinum, the highest level of cloud support, within one year.",
 
     "highlights": [
-      "Mentored 30+ Cloud Engineers",
-      "Best Performer — Bi-Annual Award, Google Operations Center",
-      "Presented business reviews to leadership",
-      "Designed automation initiatives reducing manual effort",
-      "Helped enterprise customers implement security best practices"
+      "Led 30 engineers across four technical shards: Network, Platform, Infrastructure and Data",
+      "Helped elevate the support operation from Silver to Platinum within one year",
+      "Managed contractual service-delivery performance: CES, SLA compliance, Time to Mitigate (TTM), quality and productivity",
+      "Coordinated Quality Assurance, Learning & Development and Queue Management functions",
+      "Best Performer (Bi-Annual Award) and Jump Starter TL — Google Operations Center"
     ],
 
     "projects": [
       {
         "name": "Google Cloud Support",
         "highlights": [
-          "Enterprise escalation and architecture guidance",
-          "IAM and security posture reviews for cloud customers"
+          "Enterprise customer cases requiring architectural guidance",
+          "Ownership of critical escalations"
         ]
       }
     ],
 
     "technologies": [
       "Google Cloud",
-      "Security",
-      "IAM",
-      "Automation",
+      "Support Operations",
+      "SLA / CES / TTM",
+      "Escalation Management",
       "Leadership"
     ]
   },
 
   {
-    "id": 4,
+    "id": 3,
     "current": false,
     "year": "Oct 2017 - Oct 2021",
     "company": "Cisco Systems",
@@ -149,10 +116,11 @@
     "impact": "Designed modern DevOps platforms by introducing containerization, CI/CD and infrastructure automation across enterprise applications.",
 
     "highlights": [
-      "Migrated monolithic applications to Docker",
-      "Designed Jenkins CI/CD pipelines",
-      "Built Google Cloud environments",
-      "Implemented Envoy, Consul and Terraform automation",
+      "Modernized monolithic applications into Docker-based microservices",
+      "Built CI/CD workflows using CloudBees Jenkins",
+      "Designed GCP-based Dev and Staging environments",
+      "Implemented Terraform and Ansible automation workflows",
+      "Configured Envoy and Consul-based infrastructure",
       "Best Performer — Quarterly Award, Cisco Systems"
     ],
 
@@ -178,7 +146,7 @@
   },
 
   {
-    "id": 5,
+    "id": 4,
     "current": false,
     "year": "May 2016 - Sep 2017",
     "company": "SecureKloud (8K Miles)",
@@ -189,10 +157,10 @@
     "impact": "Helped enterprise customers adopt AWS through automation, monitoring and cloud-native operational practices.",
 
     "highlights": [
+      "Developed CloudWatch dashboards and Lambda automation",
+      "Supported secure and scalable cloud infrastructure operations",
       "AWS CloudFormation automation",
-      "Python automation using boto",
-      "CloudWatch dashboards",
-      "Lambda automation"
+      "Python automation using boto"
     ],
 
     "projects": [
@@ -215,7 +183,7 @@
   },
 
   {
-    "id": 6,
+    "id": 5,
     "current": false,
     "year": "Jun 2015 - May 2016",
     "company": "Qruize Technologies",
@@ -223,7 +191,7 @@
     "role": "Technical Lead",
     "location": "Chennai, India",
 
-    "impact": "Led hybrid cloud implementations involving AWS, OpenStack and enterprise migrations.",
+    "impact": "Supported CliQr-based hybrid cloud management systems across AWS and OpenStack, including enterprise migrations.",
 
     "highlights": [
       "Hybrid cloud deployments",
@@ -251,7 +219,7 @@
   },
 
   {
-    "id": 7,
+    "id": 6,
     "current": false,
     "year": "Feb 2011 - Oct 2014",
     "company": "Real Image",
@@ -262,6 +230,7 @@
     "impact": "Started my engineering career managing large-scale Linux infrastructure while automating repetitive operational tasks.",
 
     "highlights": [
+      "Managed secure cloud-based file workflows",
       "Managed 100+ Linux servers",
       "Patch automation",
       "Shell scripting",

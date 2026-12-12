@@ -65,7 +65,7 @@
       "tagline": "A retrieval-grounded support assistant that answers from your own runbooks instead of guessing.",
       "context": "Cognizant Technology Solutions",
       "period": "2025 - Present",
-      "status": "In production",
+      "status": "PoC",
       "category": "AI Platform",
 
       "problem": "Enterprise support teams held their knowledge in scattered runbooks, ticket history and the heads of a handful of senior engineers. New joiners escalated problems that had already been solved a dozen times, and a general-purpose LLM was worse than useless here: it answered confidently from training data that had never seen the customer's environment.",
@@ -109,7 +109,6 @@
       ],
 
       "outcomes": [
-        "Projected impact: 20% support-productivity gain and 10% reduction in consult rates via query deflection and high-accuracy guidance.",
         "High-risk customers are flagged pre-escalation from historical signals — escalation rate, CES, stagnation.",
         "Support knowledge is queryable in natural language instead of grep-and-hope across runbooks, with sources attached to every answer.",
         "New joiners self-serve on problems that previously required a senior escalation."
@@ -168,7 +167,8 @@
       ],
 
       "outcomes": [
-        "Projected impact: 60% improvement in quality hiring and 35% advancement in critical metrics for Cloud Support.",
+        "Identified 26 of 124 interview-cleared candidates as unsuitable before project onboarding.",
+        "Reduced training from 8 weeks to 6 weeks (25%) and improved technical delivery quality.",
         "Candidates are assessed on live Linux, Java and Python environments rather than on questions about them.",
         "Untrusted code runs inside a per-session boundary that is disposed on completion.",
         "Assessment reports are generated from behavioral data, not just final scores."
@@ -183,7 +183,7 @@
       "tagline": "An LLM lens over associate performance — anomalies flagged, coaching prescribed, and the reports nobody had time for, written automatically.",
       "context": "Cognizant Technology Solutions",
       "period": "2025 - Present",
-      "status": "Building",
+      "status": "PoC",
       "category": "AI Platform",
 
       "problem": "Associate performance, engagement and growth are tracked across fragmented tools with no real-time view. Underperformance surfaces late, top performers go unrecognised, development actions are never followed up, and evaluations stay inconsistent across sites and specialisations.",
@@ -241,8 +241,8 @@
       "title": "AI Technical Interviewer",
       "tagline": "A voice-and-video technical interviewer that runs the conversation live on Gemini, watches integrity on the candidate's own device, and writes the scorecard itself.",
       "context": "Cognizant Technology Solutions",
-      "period": "2026 - Present",
-      "status": "Building",
+      "period": "2025 - Present",
+      "status": "PoC",
       "category": "AI Platform",
 
       "problem": "A good technical interview is a conversation: it listens to an answer, senses where the understanding is thin, and drills in. That costs an hour of senior-engineer time per candidate, so at scale candidates get scripted questions that measure recall of answers rehearsed on the internet. Handing it to a text chatbot is worse — turn-based typing flattens the pacing, hesitation and interruption that reveal how someone actually thinks — and proctoring an online session usually means shipping the candidate's camera feed to a third party.",
@@ -363,10 +363,16 @@
       "stack": ["Ollama", "Open WebUI", "Local LLMs"]
     },
     {
-      "name": "OpenClaw",
-      "status": "Building",
-      "summary": "Telegram-native AI automation. Agent workflows triggered from chat, with the messaging layer as the interface rather than another dashboard nobody opens.",
-      "stack": ["Python", "Telegram Bot API", "LLM agents"]
+      "name": "JobScout on OpenBot",
+      "status": "Active",
+      "summary": "A personal agent built on OpenBot that scans LinkedIn every day and suggests the jobs that match Hari's profile, so he no longer has to read every post to find the roles worth applying for.",
+      "stack": ["OpenBot", "AI agents", "LinkedIn", "Daily schedule"]
+    },
+    {
+      "name": "Open Model Evaluations",
+      "status": "Active",
+      "summary": "Hands-on testing of open models from Hugging Face, including Google's MedGemma 2 for medical text and image understanding, to see how they hold up outside the benchmark tables.",
+      "stack": ["Hugging Face", "MedGemma 2", "Open models"]
     },
     {
       "name": "ApplyPilot",
@@ -377,8 +383,8 @@
     {
       "name": "Dory",
       "status": "Active",
-      "summary": "The little blue guide living on this site — a slightly forgetful fish who answers questions about Hari using retrieval over his portfolio knowledge, optionally sharpened by an open LLM on Groq's free tier. Zero dependencies, no backend.",
-      "stack": ["JavaScript", "TF-IDF retrieval", "GPT-OSS 120B via Groq"]
+      "summary": "The little blue guide living on this site — a slightly forgetful fish who answers questions about Hari using retrieval over his portfolio knowledge, sharpened by an open LLM on Groq through a small Cloudflare Worker proxy that keeps the API key off the page. Zero front-end dependencies.",
+      "stack": ["JavaScript", "TF-IDF retrieval", "GPT-OSS 120B via Groq", "Cloudflare Workers"]
     }
   ]
 }

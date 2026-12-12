@@ -12,7 +12,7 @@
         "yourself",
         "person"
       ],
-      "text": "Hari (Harisankar) is a Senior Cloud Architect at Cognizant Technology Solutions, based in Hyderabad, India. He has 15+ years of experience across enterprise infrastructure, cloud architecture, DevOps and AI-driven automation, having worked at Google Operations Center, Cisco Systems, SecureKloud, Qruize Technologies and Real Image before Cognizant."
+      "text": "Hari (Harisankar) is a Senior Cloud Architect at Cognizant Technology Solutions, based in Hyderabad, India. He has 15+ years of experience across enterprise cloud architecture, platform engineering, global cloud support operations and AI solution delivery, having worked at Google Operations Center (Alphabet), Cisco Systems, SecureKloud, Qruize Technologies and Real Image before Cognizant."
     },
     {
       "id": "contact",
@@ -54,7 +54,7 @@
         "background",
         "story"
       ],
-      "text": "Hari has 15+ years of engineering experience: he started managing 100+ Linux servers at Real Image in 2011, moved into cloud with AWS at SecureKloud and Qruize, built DevOps platforms for Cisco Webex from 2017-2021, led 30+ GCP engineers at Google Operations Center from 2021-2024, managed a GCP operations merger at Cognizant in 2024-2025, and is now Senior Cloud Architect building AI-driven platforms on Google Cloud with Vertex AI and Gemini."
+      "text": "Hari has 15+ years of engineering experience: he started at Real Image in 2011, moved into cloud with SecureKloud and Qruize, built DevOps and GCP environments as Technical Solution Architect at Cisco from 2017-2021, owned GCP technical support delivery at Google Operations Center from 2021-2024 (30 engineers, Silver to Platinum support tier in one year), and joined Cognizant in August 2024 as Senior Cloud Architect. Since April 2025 he has led AI solution architecture and the engineering pod there, delivering CORE, a production AI assessment platform."
     },
     {
       "id": "role-cognizant-now",
@@ -67,9 +67,17 @@
         "role",
         "work",
         "today",
-        "present"
+        "present",
+        "romania",
+        "israel",
+        "europe",
+        "vmo",
+        "pod",
+        "leadership",
+        "manager",
+        "merger"
       ],
-      "text": "Since July 2025 Hari is Senior Cloud Architect at Cognizant Technology Solutions in Hyderabad. He leads AI-driven GCP transformation: designing enterprise applications with Google Cloud, Vertex AI and Gemini to automate support operations. Projected impact across his portfolio: 20% support-productivity gain and 10% reduction in consult rates. He also won the Transformation Spot Achiever award there."
+      "text": "Since August 2024 Hari is Senior Cloud Architect at Cognizant Technology Solutions in Hyderabad. In April 2025 he moved into AI solution architecture and engineering leadership: he leads the engineering pod and owns end-to-end AI solution architecture — business problem, solution strategy, LLM and technology selection, RAG and agentic workflow design, integrations, cloud infrastructure, security and scale. He engages Google VMO business sponsors, preparing BRDs and Technical Design documents and obtaining approval before development. He was cross-site delivery synergy lead for India, Romania and Israel for about six months. He delivered CORE to production, and won the Transformation Spot Achiever and Raising the Bar awards at Cognizant."
     },
     {
       "id": "project-caas",
@@ -86,7 +94,7 @@
         "guardrails",
         "agentic"
       ],
-      "text": "Cloud Assist as a Service (CaaS) is Hari's agentic AI platform for Google Cloud support (PoC stage at Cognizant): a portfolio of specialized agents — incident response (SRE), security sentinel, compliance guardian, FinOps controller and migration navigator — orchestrated through the open Agent2Agent protocol on Vertex AI Agent Builder and Google's Agent Development Kit (ADK). Agents run a continuous perception-reasoning-action loop over native GCP telemetry (Cloud Logging, Monitoring, Pub/Sub) with a Vertex AI Vector Search and Spanner Graph memory fabric. Safety is deterministic, not model-judged: OPA/Rego policy gates, zero-standing privilege with JIT tokens via Workload Identity Federation, Terraform state locking, GitOps loop pausing, canary staging with atomic auto-rollback, a 45-second fail-closed telemetry watchdog and poison-pill quarantine. Autonomy is graduated — shadow mode, HITL approval gates, then zero-touch within an approved policy envelope — with a verifiable graduation protocol (30 human-verified remediations, 99%+ acceptance, zero guardrail violations). The end-to-end PoC loop is proven: anomaly detected, playbook retrieved, HITL-approved, sandboxed execution, telemetry-validated closure. Humans shift from operators to policy-makers."
+      "text": "Cloud Assist as a Service (CaaS) is Hari's agentic AI platform for Google Cloud support (approved for development at Cognizant after a successful PoC): a portfolio of specialized agents — incident response (SRE), security sentinel, compliance guardian, FinOps controller and migration navigator — orchestrated through the open Agent2Agent protocol on Vertex AI Agent Builder and Google's Agent Development Kit (ADK). Agents run a continuous perception-reasoning-action loop over native GCP telemetry (Cloud Logging, Monitoring, Pub/Sub) with a Vertex AI Vector Search and Spanner Graph memory fabric. Safety is deterministic, not model-judged: OPA/Rego policy gates, zero-standing privilege with JIT tokens via Workload Identity Federation, Terraform state locking, GitOps loop pausing, canary staging with atomic auto-rollback, a 45-second fail-closed telemetry watchdog and poison-pill quarantine. Autonomy is graduated — shadow mode, HITL approval gates, then zero-touch within an approved policy envelope — with a verifiable graduation protocol (30 human-verified remediations, 99%+ acceptance, zero guardrail violations). The end-to-end PoC loop is proven: anomaly detected, playbook retrieved, HITL-approved, sandboxed execution, telemetry-validated closure. Humans shift from operators to policy-makers."
     },
     {
       "id": "project-digital-sme",
@@ -100,7 +108,7 @@
         "project",
         "assistant"
       ],
-      "text": "Digital SME is Hari's retrieval-augmented support assistant at Cognizant: a Gemini Enterprise chatbot for Support Engineers that answers from the 'Golden dataset' instead of model memory, with citations. It includes an intelligent customer prioritization engine that flags high-risk accounts pre-escalation using historical signals (escalation rate, CES, stagnation) and an automated case-review pipeline replacing manual reviews of risky 'smoky' cases. Runs as FastAPI on Cloud Run with Vertex AI embeddings and vector search. Projected impact: 20% support-productivity gain, 10% fewer consult-rate cases via query deflection."
+      "text": "Digital SME is a proactive intelligence workflow Hari is building at Cognizant (PoC stage): a Gemini Enterprise assistant for Support Engineers that answers from the 'Golden dataset' instead of model memory, with citations. It includes a customer prioritization engine that flags high-risk accounts pre-escalation using historical signals (escalation rate, CES, stagnation) and an automated case-review pipeline replacing manual reviews of risky 'smoky' cases. Runs as FastAPI on Cloud Run with Vertex AI embeddings and vector search."
     },
     {
       "id": "project-core",
@@ -113,7 +121,7 @@
         "candidates",
         "exam"
       ],
-      "text": "C.O.R.E (Comprehensive Online Review of Expertise) is Hari's assessment platform: Angular/PostgreSQL full-stack framework with Gemini 2.5 Flash driving computerized adaptive testing, an integrated Linux sandbox lab (VM/Docker) for hands-on terminal evaluations that self-destructs after completion, basic proctoring, behavioral analytics, and a Gemini-powered Behavioral AI simulator evaluating soft and technical skills across personas. Projected impact: 60% improvement in quality hiring and 35% advancement in critical Cloud Support metrics."
+      "text": "CORE (C.O.R.E, Comprehensive Online Review of Expertise) is Hari's production AI-driven practical technical assessment platform at Cognizant, used as a pre-onboarding quality gate. Hari led its architecture and engineering delivery. It evaluates candidates in live technical environments: Gemini 2.5 Flash drives adaptive testing, and an integrated Linux sandbox lab (VM/Docker) runs hands-on terminal evaluations that self-destruct after completion, with basic proctoring and behavioral analytics. Results: it identified 26 of 124 interview-cleared candidates as unsuitable before project onboarding, and reduced training from 8 weeks to 6 weeks (25%). Built with Gemini 2.5 Flash, Angular, PostgreSQL, Docker and Linux."
     },
     {
       "id": "project-ai-interviewer",
@@ -128,20 +136,7 @@
         "live",
         "assessment"
       ],
-      "text": "AI Technical Interviewer is Hari's real-time voice-and-video interview platform (currently building at Cognizant): a Next.js/WebRTC browser streams 16 kHz audio via AudioWorklet and 1 FPS video frames over WebSockets to a FastAPI gateway, which runs a bidirectional live session on the Gemini Multimodal Live API — natural conversation with context-aware follow-ups and mid-sentence barge-in across Linux, compute systems, GKE and AI/ML infrastructure. Client-side MediaPipe edge proctoring detects gaze drift, secondary faces and device switching on-device, logging only incidents. After each session a Gemini scoring engine emits Pydantic-validated scorecards: STAR-method answers, Junior-to-Staff depth levels and integrity scores. Stack: FastAPI, Pydantic, PostgreSQL, Redis and Docker."
-    },
-    {
-      "id": "role-cognizant-manager",
-      "tags": [
-        "manager",
-        "merger",
-        "operations",
-        "europe",
-        "romania",
-        "israel",
-        "led"
-      ],
-      "text": "From August 2024 to July 2025 Hari was Senior Cloud Manager at Cognizant, guiding GCP operations teams across India and Europe. He completed the merger of GCP operations uniting teams across Romania and Israel, led the Transformation team infusing AI into workflows, and won the 'Raising the Bar - above and beyond' award."
+      "text": "AI Technical Interviewer is Hari's real-time voice-and-video interview platform (PoC stage at Cognizant): a Next.js/WebRTC browser streams 16 kHz audio via AudioWorklet and 1 FPS video frames over WebSockets to a FastAPI gateway, which runs a bidirectional live session on the Gemini Multimodal Live API — natural conversation with context-aware follow-ups and mid-sentence barge-in across Linux, compute systems, GKE and AI/ML infrastructure. Client-side MediaPipe edge proctoring detects gaze drift, secondary faces and device switching on-device, logging only incidents. After each session a Gemini scoring engine emits Pydantic-validated scorecards: STAR-method answers, Junior-to-Staff depth levels and integrity scores. Stack: FastAPI, Pydantic, PostgreSQL, Redis and Docker."
     },
     {
       "id": "role-goc",
@@ -152,9 +147,14 @@
         "goc",
         "technical",
         "lead",
-        "mentor"
+        "mentor",
+        "platinum",
+        "silver",
+        "sla",
+        "escalation",
+        "alphabet"
       ],
-      "text": "Hari was Technical Lead at Google Operations Center (October 2021 - August 2024), leading and mentoring a team of 30+ engineers solving GCP issues across specializations. He helped top-tier GCP customers implement security best practices, presented business reviews to stakeholders, drove automation and FTE-savings initiatives, and won Best Performer (Bi-Annual Award) plus the Jump Starter TL recognition."
+      "text": "Hari was Technical Lead at Google Operations Center (Alphabet) from October 2021 to August 2024. He owned delivery operations for Google Cloud Platform technical support, leading 30 engineers across four technical shards: Network, Platform, Infrastructure and Data, and coordinated Quality Assurance, Learning & Development and Queue Management functions. He helped elevate the support operation from Silver to Platinum, the highest level of cloud support, within one year; managed contractual service-delivery performance across Customer Effort Score (CES), SLA compliance, Time to Mitigate (TTM), quality and productivity; and handled enterprise cases needing architectural guidance and critical escalations. He won Best Performer (Bi-Annual Award) and Jump Starter TL."
     },
     {
       "id": "role-cisco",
@@ -169,7 +169,7 @@
         "envoy",
         "consul"
       ],
-      "text": "At Cisco Systems (October 2017 - October 2021) Hari was Technical Solution Architect handling a DevOps team for Webex: set up CI/CD via CloudBees Jenkins for all Webex deployments, independently converted a monolithic application to Docker-based microservices, built Dev/Staging environments on GCP with bastion access, and set up Envoy and Consul using Ansible and Terraform. He won Best Performer (Quarterly) and the Ninja Black Belt on Security."
+      "text": "At Cisco Systems (October 2017 - October 2021) Hari was Technical Solution Architect handling a DevOps team for Webex: set up CI/CD via CloudBees Jenkins for all Webex deployments, independently converted a monolithic application to Docker-based microservices, built Dev/Staging environments on GCP with bastion access, and set up Envoy and Consul using Ansible and Terraform. He won the Best Performer (Quarterly) award."
     },
     {
       "id": "role-securekloud",
@@ -183,7 +183,7 @@
         "cloudwatch",
         "novartis"
       ],
-      "text": "At SecureKloud / 8K Miles (May 2016 - September 2017) Hari was Lead Cloud Engineer helping enterprise customers like Novartis adopt AWS: user account provisioning via CloudFormation and Python (boto), CloudWatch dashboards and custom metrics, Lambda automation, and AWS auditing/logging practices."
+      "text": "At SecureKloud / 8K Miles (May 2016 - September 2017) Hari was Lead Cloud Engineer helping enterprise customers like Novartis adopt AWS: user account provisioning via CloudFormation and Python (boto), CloudWatch dashboards and custom metrics, Lambda automation, and AWS auditing/logging practices. He also supported secure and scalable cloud infrastructure operations."
     },
     {
       "id": "role-qruize",
@@ -227,7 +227,7 @@
         "credential",
         "qualified"
       ],
-      "text": "Hari holds five certifications: Professional Cloud Architect (Google Cloud, 2024-2026), Professional Cloud Security Engineer (Google Cloud, 2025-2027), HashiCorp Certified Terraform Associate 003 (2024-2026), Professional Cloud DevOps Engineer (Google Cloud, 2022-2024) and AWS Professional Cloud Architect (2021-2023). The first three are currently active."
+      "text": "Hari holds five certifications. Active: Google Cloud Professional Cloud Security Engineer (2025-2027) and Google Cloud Professional Cloud Architect (active through 2026). Earlier, now expired: Google Cloud Professional Cloud DevOps Engineer (2022-2024), AWS Certified Solutions Architect - Professional (2021-2023) and HashiCorp Certified: Terraform Associate (2024-2026)."
     },
     {
       "id": "awards",
@@ -237,10 +237,9 @@
         "recognition",
         "best",
         "performer",
-        "achiever",
-        "ninja"
+        "achiever"
       ],
-      "text": "Hari's awards: Best Performer Bi-Annual Award and Jump Starter TL (Google Operations Center), Best Performer Quarterly and Ninja Black Belt on Security (Cisco Systems), Raising the Bar - Above and Beyond and Transformation Spot Achiever (Cognizant)."
+      "text": "Hari has won five awards: Transformation Spot Achiever and Raising the Bar - Above and Beyond (Cognizant), Best Performer Bi-Annual Award and Jump Starter TL (Google Operations Center), and Best Performer Quarterly Award (Cisco Systems)."
     },
     {
       "id": "education",
@@ -267,9 +266,13 @@
         "languages",
         "knows",
         "terraform",
-        "python"
+        "python",
+        "kubernetes",
+        "adk",
+        "agentic",
+        "bigquery"
       ],
-      "text": "Hari's core stack: Google Cloud Platform and AWS; Infrastructure as Code with Terraform and Ansible; containerization with Docker; CI/CD with Jenkins, Cloud Build and Lambda; scripting in Python and Shell/Bash; security operations with IAM, VPC and Security Command Center; API design and integration; and AI deployment with Vertex AI and Gemini. He also works with Angular frontends and PostgreSQL."
+      "text": "Hari's skills: AI and agentic systems (Generative AI, LLMs, RAG, agentic AI, Gemini, Gemini Enterprise, Vertex AI, Vertex AI Search, Google ADK, Agent Builder); cloud and solution architecture (Google Cloud, AWS, Cloud Run, Kubernetes, Docker); AI solution engineering (Python, FastAPI, BigQuery, Spanner Graph, PostgreSQL, knowledge retrieval and grounding, integrations, PoC-to-delivery); cloud operations and service delivery (SLA compliance, CES, TTM, quality, queue management, critical escalations); infrastructure as code and automation (Terraform, Ansible, Jenkins/CloudBees, CI/CD, Linux); and leadership (cross-site delivery, stakeholder engagement, BRDs, Technical Design documents, solution approvals)."
     },
     {
       "id": "ai-interest",
@@ -283,7 +286,7 @@
         "machine",
         "learning"
       ],
-      "text": "Hari's current focus is practical GenAI: retrieval-augmented assistants grounded in enterprise data (Digital SME), adaptive AI-driven assessments (C.O.R.E), and agentic automation workflows. His philosophy is grounding every answer in retrieved internal documents rather than trusting model memory alone, and keeping the corpus and model swappable to avoid lock-in."
+      "text": "Hari's current focus is practical GenAI: retrieval-augmented assistants grounded in enterprise data (Digital SME), AI-driven assessment in production (CORE), and agentic automation workflows. His philosophy is grounding every answer in retrieved internal documents rather than trusting model memory alone, and keeping the corpus and model swappable to avoid lock-in."
     },
     {
       "id": "lab-localai",
@@ -298,15 +301,29 @@
       "text": "Local AI Lab is Hari's self-hosted LLM inference setup: Ollama and Open WebUI running on local hardware, model comparison, quantization trade-offs, and studying where local inference genuinely beats an API call."
     },
     {
-      "id": "lab-openclaw",
+      "id": "lab-jobscout",
       "tags": [
-        "openclaw",
-        "personal",
-        "assistant",
-        "telegram",
-        "agent"
+        "jobscout",
+        "openbot",
+        "job",
+        "linkedin",
+        "agent",
+        "automation"
       ],
-      "text": "Personal Assistant using OpenClaw is Hari's Telegram-native AI automation project: agent workflows triggered from chat, with messaging as the interface rather than another dashboard."
+      "text": "JobScout is an agent Hari set up on OpenBot, which he created. Every day it scans LinkedIn and suggests the jobs that match his profile, so he doesn't have to go through each post to find the exact matches worth applying for."
+    },
+    {
+      "id": "lab-model-evals",
+      "tags": [
+        "medgemma",
+        "hugging",
+        "face",
+        "huggingface",
+        "open",
+        "models",
+        "evaluation"
+      ],
+      "text": "Hari has tested open models from Hugging Face, including Google's MedGemma 2, as part of his AI Lab experiments with open and self-hosted models."
     },
     {
       "id": "lab-applypilot",
@@ -332,7 +349,7 @@
         "chatbot",
         "guide"
       ],
-      "text": "Dory is me - Hari's slightly forgetful little guide living on this site! I answer questions about Hari by retrieving from his portfolio knowledge, optionally sharpened by an open LLM running on Groq. I was built with zero dependencies and no backend server."
+      "text": "Dory is me - Hari's slightly forgetful little guide living on this site! I answer questions about Hari by retrieving from his portfolio knowledge, optionally sharpened by an open LLM running on Groq. I was built with zero dependencies; my answers go through a small Cloudflare Worker so the API key stays off the page."
     },
     {
       "id": "site-purpose",
@@ -364,9 +381,32 @@
         "gamified",
         "scorecard",
         "skillcraft",
-        "project"
+        "project",
+        "e360"
       ],
-      "text": "Elevate 360 is Hari's LLM-powered performance dashboard at Cognizant (currently building). It unifies associate performance data to proactively detect anomalies, explain TSR/SME/Lead scorecard fluctuations, raise real-time alerts on sensitive cases before they escalate, generate personalised coaching recommendations (integrating with Skillcraft), and automate team/site/specialisation comparison reports. Built with FastAPI on Cloud Run, Vertex AI, Cloud SQL, BigQuery, Terraform and Angular."
+      "text": "Elevate 360 (E360) is Hari's LLM performance intelligence platform at Cognizant (PoC stage). It unifies associate performance data to proactively detect anomalies, explain TSR/SME/Lead scorecard fluctuations, raise real-time alerts on sensitive cases before they escalate, generate personalised coaching recommendations (integrating with Skillcraft), and automate team/site/specialisation comparison reports. Built with FastAPI on Cloud Run, Vertex AI, Cloud SQL, BigQuery, Terraform and Angular."
+    },
+    {
+      "id": "achievements",
+      "tags": [
+        "achievement",
+        "achievements",
+        "biggest",
+        "accomplishment",
+        "accomplishments",
+        "proud",
+        "proudest",
+        "greatest",
+        "impact",
+        "highlight",
+        "highlights",
+        "notable",
+        "wins",
+        "success",
+        "results",
+        "known"
+      ],
+      "text": "Hari's biggest achievements: at Cognizant he led the architecture and delivery of CORE, a production AI assessment platform that caught 26 of 124 interview-cleared candidates as unsuitable before project onboarding and cut training from 8 weeks to 6 (25%). At Google Operations Center he helped lift the GCP support operation from Silver to Platinum, the highest cloud support tier, within one year, while leading 30 engineers across Network, Platform, Infrastructure and Data. He also served as cross-site delivery lead for India, Romania and Israel for about six months, and has won five awards across Cognizant, Google Operations Center and Cisco."
     },
     {
       "id": "why-hire",
@@ -386,7 +426,7 @@
         "good",
         "best"
       ],
-      "text": "Why Hari is worth hiring: fifteen-plus years that trace the exact arc modern platforms need — Linux infrastructure, network architecture at Cisco, cloud operations leadership at Google Operations Center, and now AI-driven GCP transformation as Senior Cloud Architect at Cognizant. He turns problem statements into shipped LLM systems (Digital SME, C.O.R.E, Elevate 360), carries projected impact of 20% support-productivity gain and 10% fewer consult cases, has won Best Performer awards at Cisco, GOC and Cognizant, and has mentored 30+ engineers along the way. Reachable at pnharisankar@outlook.com or +91-9600124898."
+      "text": "Why Hari is worth hiring: fifteen-plus years that trace the arc modern platforms need — Linux infrastructure, DevOps and GCP environments at Cisco, owning Google Cloud support delivery at Google Operations Center, and now AI solution architecture and engineering leadership at Cognizant. He ships measurable results: CORE, his production AI assessment platform, caught 26 of 124 interview-cleared candidates as unsuitable before onboarding and cut training from 8 to 6 weeks; at Google Operations Center he led 30 engineers and helped lift the support operation from Silver to Platinum within one year. He has won five awards across Cisco, Google Operations Center and Cognizant. Reachable at pnharisankar@outlook.com or +91-9600124898."
     },
     {
       "id": "weakness-growth",
@@ -410,7 +450,7 @@
         "criticism",
         "overrated"
       ],
-      "text": "Hari's honest take on weaknesses: every stage of his career pushed him into unfamiliar water — Linux servers, then AWS, then DevOps at Cisco, then leading 30+ engineers at Google Operations Center, then GenAI architecture — and each time he started as a beginner and closed the gap fast, backed by five certifications (three currently active). His current stretch area is agentic automation workflows beyond prototypes. For a franker strengths-and-gaps conversation, email pnharisankar@outlook.com."
+      "text": "Hari's honest take on weaknesses: every stage of his career pushed him into unfamiliar water — Linux servers, then AWS, then DevOps at Cisco, then leading 30 engineers at Google Operations Center, then GenAI architecture — and each time he started as a beginner and closed the gap fast, backed by five certifications (two currently active). His current stretch area is agentic automation workflows beyond prototypes. For a franker strengths-and-gaps conversation, email pnharisankar@outlook.com."
     },
     {
       "id": "skills-genai",
@@ -428,7 +468,7 @@
         "artificial",
         "intelligence"
       ],
-      "text": "Hari's GenAI skill: he designs LLM-powered products end to end — retrieval-grounded assistants with citations (Digital SME), sandboxed AI assessment (C.O.R.E), and an LLM insight dashboard (Elevate 360). Working stack: Vertex AI, Gemini, GPT-OSS on Groq, embeddings and RAG orchestration on FastAPI. He treats grounding, evaluation and hallucination control as design requirements, not afterthoughts."
+      "text": "Hari's GenAI skill: he owns AI solution architecture end to end — LLM and technology selection, RAG and agentic workflow design, integrations, security and scale. Shipped and in-flight work: CORE (production AI assessment), Digital SME (retrieval-grounded support assistant), E360 (LLM performance intelligence), the AI Technical Interviewer and CaaS (agentic cloud support). Working stack: Vertex AI, Vertex AI Search, Gemini, Gemini Enterprise, Google ADK, Agent Builder, GPT-OSS on Groq, embeddings and RAG orchestration on FastAPI. He treats grounding, evaluation and hallucination control as design requirements, not afterthoughts."
     },
     {
       "id": "skills-cloud",
@@ -481,7 +521,7 @@
         "awards",
         "transformation"
       ],
-      "text": "Hari's leadership skill: he leads the Transformation team infusing AI into support workflows at Cognizant, united Google Cloud operations across Romania and Israel after a merger, and mentored 30+ cloud engineers at Google Operations Center. Recognition followed every chapter: Best Performer at Cisco, Bi-Annual Best Performer at GOC, and both Transformation Spot Achiever and Raising the Bar at Cognizant."
+      "text": "Hari's leadership skill: he leads the engineering pod for AI initiatives at Cognizant, engaging Google VMO sponsors through BRDs, Technical Design documents and solution approvals, and served as cross-site delivery synergy lead for India, Romania and Israel. At Google Operations Center he led 30 engineers across four technical shards and helped lift the support operation from Silver to Platinum within one year. Recognition followed every chapter: Best Performer at Cisco, Bi-Annual Best Performer and Jump Starter TL at Google Operations Center, and Transformation Spot Achiever and Raising the Bar at Cognizant."
     }
   ]
 }
