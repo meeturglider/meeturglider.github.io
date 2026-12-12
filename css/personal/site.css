@@ -735,3 +735,67 @@ footer .copyright {
         justify-content: center;
     }
 }
+
+/* Header "Leave a note" button: always visible, also on phones */
+
+.nav-links {
+    margin-left: auto;
+}
+
+.nav-note {
+    display: inline-flex;
+    align-items: center;
+    gap: .45rem;
+    min-height: 40px;
+    padding: .45rem .95rem;
+    border: 1px solid var(--accent-border);
+    border-radius: var(--radius-pill);
+    background: var(--accent-soft);
+    color: var(--accent-light);
+    font-size: var(--step--1);
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    touch-action: manipulation;
+    transition: border-color var(--transition), background var(--transition), color var(--transition);
+}
+
+.nav-note:hover,
+.nav-note:focus-visible {
+    border-color: var(--accent-light);
+    background: rgba(96, 165, 250, .16);
+    color: var(--text);
+}
+
+.nav-note-icon {
+    font-size: 1rem;
+    line-height: 1;
+}
+
+@media (max-width: 860px) {
+
+    .nav-note {
+        margin-left: auto;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .nav-note {
+        min-width: 44px;
+        min-height: 44px;
+        justify-content: center;
+        padding: .45rem;
+    }
+
+    .nav-note-label {
+        display: none;
+    }
+}
+
+@media print {
+
+    .nav-note {
+        display: none;
+    }
+}

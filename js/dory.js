@@ -332,17 +332,28 @@ export function initDory() {
 
     noteBtn?.addEventListener("click", toggleNote);
 
+    /* Header "Leave a note" button: open Dory with the note form showing. */
+    document.getElementById("headerNote")?.addEventListener("click", () => {
+        if (!chat.open) open();
+        if (noteCard) {
+            noteCard.hidden = false;
+            noteText?.focus();
+        }
+    });
+
     if (noteCancel) noteCancel.addEventListener("click", () => { hideNote(); });
 
     if (noteCard) {
         noteCard.addEventListener("submit", async (event) => {
             event.preventDefault();
+            const name = noteName.value.trim();
             const note = noteText.value.trim();
+            if (!name) { noteName.value = ""; noteName.focus(); return; }
             if (!note) { noteText.focus(); return; }
 
             const sent = window.__tracker
                 ? await window.__tracker.postNote({
-                    name: noteName.value.trim() || null,
+                    name: name,
                     company: noteCompany.value.trim() || null,
                     note: note
                 })
