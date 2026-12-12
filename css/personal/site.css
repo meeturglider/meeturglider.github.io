@@ -283,3 +283,318 @@
         flex-direction: column;
     }
 }
+
+/* ==========================================================================
+   Polish pass — refined dark theme
+   Same layout and copy; tighter type, one clear primary action, calmer
+   cards and a consistent section rhythm. Additive overrides only.
+   ========================================================================== */
+
+/* Shared card surface: a faint top highlight and warmer fill than the flat
+   glass, so cards read as objects rather than outlines. */
+
+.stat-card,
+.cert-list li,
+.currently-building li {
+    border-color: rgba(255, 255, 255, .07);
+    background:
+        linear-gradient(180deg, rgba(255, 255, 255, .035), rgba(255, 255, 255, 0) 60%),
+        rgba(17, 25, 43, .78);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .05);
+}
+
+/* Hero */
+
+.tag {
+    margin-bottom: 1.25rem;
+    color: var(--text-muted);
+    font-size: var(--step--1);
+    font-weight: 600;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-weight: 800;
+    letter-spacing: -.035em;
+}
+
+.hero h1 span {
+    margin-top: .35rem;
+    padding-bottom: .08em; /* keeps descenders inside the clipped gradient */
+    background: linear-gradient(120deg, var(--accent-light) 10%, #a5b4fc 90%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero h2 {
+    margin-top: 1rem;
+    font-weight: 600;
+    letter-spacing: -.01em;
+}
+
+.hero-description {
+    font-size: var(--step-1);
+}
+
+.hero-buttons {
+    gap: .75rem;
+}
+
+.hero-buttons .btn-primary {
+    padding-inline: 1.9rem;
+}
+
+/* Currently building: compact status rows instead of centred tiles */
+
+.currently-building {
+    margin-top: 2.5rem;
+}
+
+.currently-building h3 {
+    margin-bottom: .85rem;
+    color: var(--text-muted);
+    font-size: var(--step--1);
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.currently-building ul {
+    gap: .6rem;
+}
+
+.currently-building li {
+    display: flex;
+    align-items: center;
+    gap: .7rem;
+    padding: .8rem 1rem;
+    border-radius: var(--radius-sm);
+    color: var(--text-secondary);
+    text-align: left;
+}
+
+.currently-building li:hover {
+    border-color: var(--accent-border);
+    color: var(--text);
+    transform: translateY(-2px);
+}
+
+.currently-building .dot {
+    flex-shrink: 0;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--success);
+    animation: pulse 2.4s infinite;
+}
+
+/* Profile card: hairline border to match the other cards */
+
+.hero-profile-card {
+    border: 1px solid rgba(255, 255, 255, .07);
+    background:
+        linear-gradient(180deg, rgba(255, 255, 255, .04), rgba(255, 255, 255, 0) 50%),
+        rgba(18, 27, 45, .95);
+    box-shadow: var(--shadow), inset 0 1px 0 rgba(255, 255, 255, .05);
+}
+
+/* Worked-with strip */
+
+.worked-with {
+    padding-block: clamp(1.75rem, 3.5vw, 2.5rem);
+    border-block: 1px solid var(--border);
+    background: rgba(255, 255, 255, .015);
+}
+
+.worked-with .container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: .75rem 2.5rem;
+}
+
+.worked-with-label {
+    color: var(--text-muted);
+    font-size: var(--step--1);
+    font-weight: 600;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+}
+
+.worked-with-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: .5rem 2rem;
+}
+
+.worked-with-list li {
+    color: var(--text-secondary);
+    font-size: var(--step-0);
+    font-weight: 600;
+    letter-spacing: -.01em;
+    opacity: .75;
+    transition: opacity var(--transition), color var(--transition);
+}
+
+.worked-with-list li:hover {
+    color: var(--text);
+    opacity: 1;
+}
+
+/* Mission: labelled like the other sections, set as a lead statement */
+
+#about .section-tag {
+    margin-bottom: 1.5rem;
+}
+
+.mission-lead {
+    max-width: 62ch;
+    padding-left: clamp(1rem, 2.5vw, 1.75rem);
+    border-left: 3px solid var(--accent-border);
+    color: var(--text);
+    font-size: var(--step-2);
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: -.015em;
+}
+
+/* Stats: value, label, and a one-line proof */
+
+#about {
+    padding-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.stat-card {
+    display: flex;
+    flex-direction: column;
+    gap: .2rem;
+    padding: 1.6rem 1.4rem;
+    border-top: 2px solid var(--accent-border);
+    text-align: left;
+}
+
+.stat-card h3 {
+    margin-bottom: .1rem;
+    font-size: var(--step-3);
+    white-space: nowrap;
+}
+
+.stat-card p {
+    color: var(--text);
+    font-size: var(--step-0);
+    font-weight: 600;
+}
+
+.stat-note {
+    color: var(--text-muted);
+    font-size: .8rem;
+    line-height: 1.5;
+}
+
+/* Certifications: issuer colour mark */
+
+.certs {
+    padding-top: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.cert-list li {
+    position: relative;
+    padding-left: 2.1rem;
+}
+
+.cert-list li::before {
+    content: "";
+    position: absolute;
+    top: 1.25rem;
+    left: 1rem;
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    background: var(--text-muted);
+}
+
+.cert-list li[data-issuer="google"]::before {
+    background: #4285f4;
+}
+
+.cert-list li[data-issuer="aws"]::before {
+    background: #ff9900;
+}
+
+.cert-list li[data-issuer="hashicorp"]::before {
+    background: #a067da;
+}
+
+.awards-line {
+    max-width: 80ch;
+    margin: 1rem auto 0;
+    color: var(--text-muted);
+    font-size: var(--step--1);
+    line-height: 1.7;
+    text-align: center;
+}
+
+.awards-label {
+    margin-right: .5rem;
+    color: var(--accent-light);
+    font-weight: 600;
+}
+
+@media (max-width: 900px) {
+
+    .mission-lead {
+        margin-inline: auto;
+    }
+
+    .currently-building li {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 640px) {
+
+    .mission-lead {
+        font-size: var(--step-1);
+    }
+
+    .worked-with .container {
+        flex-direction: column;
+        gap: .75rem;
+    }
+
+    .worked-with-list {
+        gap: .4rem 1.25rem;
+    }
+
+    .worked-with-list li {
+        font-size: var(--step--1);
+    }
+
+    /* Two stat columns on phones: "Platinum" / "26 / 124" must fit ~120px */
+    .stat-card {
+        padding: 1.25rem 1rem;
+    }
+
+    .stat-card h3 {
+        font-size: var(--step-2);
+        white-space: normal;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .currently-building .dot {
+        animation: none;
+    }
+}
+
+/* Active certification marker */
+
+.cert-active {
+    color: #86efac;
+    font-weight: 600;
+}
