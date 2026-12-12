@@ -1,5 +1,5 @@
 /**
- * Hari.is-a.dev — entry point.
+ * hari.is-a.dev — entry point.
  *
  * Boots page chrome immediately, then renders the JSON-driven sections.
  */

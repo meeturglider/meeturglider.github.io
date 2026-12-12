@@ -363,7 +363,7 @@ tr:last-child td{border-bottom:0}
 .return td{background:rgba(127,178,255,.06)}
 @media (max-width:700px){body{padding:1rem}table{font-size:12px}}
 </style></head><body>
-<h1>Hari.is-a.dev visits <small>anonymous · city-level</small></h1>
+<h1>hari.is-a.dev visits <small>anonymous · city-level</small></h1>
 <div class="cards">
 <div class="card"><b>${hits.length}</b><span>visits</span></div>
 <div class="card"><b>${uniqueVids.size}</b><span>unique visitors</span></div>
