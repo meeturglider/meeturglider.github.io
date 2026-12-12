@@ -78,7 +78,8 @@ export class ProjectsRenderer {
             this.architectureBlock(project.architecture),
             this.decisionsBlock(project.decisions),
             this.listBlock("Outcome", project.outcomes, "case-outcomes"),
-            this.linksBlock(project.links)
+            this.linksBlock(project.links),
+            project.note ? el("p", { class: "case-note", text: project.note }) : null
         ]);
 
         const toggle = el("button", {
@@ -96,6 +97,12 @@ export class ProjectsRenderer {
                 this.metaRow(project),
                 el("h3", { class: "case-title", text: project.title }),
                 el("p", { class: "case-tagline", text: project.tagline }),
+                project.tldr
+                    ? el("p", { class: "case-tldr" }, [
+                        el("strong", { text: "TL;DR" }),
+                        document.createTextNode(project.tldr)
+                    ])
+                    : null,
                 project.stack && project.stack.length
                     ? el("ul", { class: "case-stack" },
                         project.stack.map((s) => el("li", { text: s })))

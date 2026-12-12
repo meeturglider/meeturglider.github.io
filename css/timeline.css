@@ -163,8 +163,9 @@
     object-fit:contain;
     flex-shrink:0;
 
-    filter:brightness(0) invert(1);
-    opacity:.8;
+    /* The logos are full-colour monogram tiles; a brightness/invert filter
+       turned each whole tile into a blank white square. */
+    opacity:.9;
 
     transition:
         transform .3s ease,

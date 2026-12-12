@@ -735,6 +735,9 @@
     display: flex;
     flex-direction: column;
     gap: .35rem;
+    /* The dock is only as wide as the launcher; without this the bubble
+       shrinks to that width and wraps one word per line. */
+    width: max-content;
     max-width: 240px;
     padding: .7rem .85rem;
     border: 1px solid var(--border);

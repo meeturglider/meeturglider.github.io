@@ -1,308 +1,95 @@
-# Hari.is-a.dev 🌌
+# hari.is-a.dev
 
-## Why "Hari.is-a.dev"?
+Personal portfolio and engineering lab of **Harisankar**, Senior Cloud Architect:
+AI solution architecture and cloud platforms on Google Cloud.
 
-Hari.is-a.dev isn't just a portfolio.
+**Live:** https://hari.is-a.dev
 
-It's an engineering lab—a place to document ideas, build automation, experiment with AI, and share practical solutions developed through real-world cloud engineering experience.
-
-Every project on this site is built with one principle:
-
-**Learn. Build. Automate. Share.**
-
-> Building cloud platforms, engineering intelligent automation, and sharing the journey.
-
-![Status](https://img.shields.io/badge/status-under%20development-blue)
-![License](https://img.shields.io/badge/license-GPLv3-green)
 ![Hosted on](https://img.shields.io/badge/Hosted-GitHub%20Pages-black)
+![License](https://img.shields.io/badge/license-GPLv3-green)
+
+> Learn. Build. Automate. Share.
 
 ---
 
-## 📖 About
+## What's on the site
 
-**Hari.is-a.dev** is my personal engineering portfolio and digital workspace.
-
-Rather than being a traditional résumé website, this project is designed to showcase my engineering philosophy, cloud architecture experience, AI experimentation, platform engineering projects, and continuous learning journey.
-
-The objective is simple:
-
-> **Build a portfolio that reflects how I engineer systems—not just where I've worked.**
-
----
-
-## 🎯 Vision
-
-This website is evolving into an **Engineering Lab** where visitors can explore:
-
-- ☁️ Cloud Architecture
-- 🚀 Platform Engineering
-- 🤖 AI Infrastructure
-- ⚙️ DevOps Automation
-- 📚 Engineering Notes
-- 🧠 AI Experiments
-- 🏗️ Personal Projects
-- 📄 Resume Variants
+| Section | What it shows |
+|---|---|
+| Hero | Role, focus, what's currently being built |
+| Mission & stats | 15+ years, 30 engineers led, Silver → Platinum support tier, CORE's 26 of 124 result |
+| Certifications & awards | Google Cloud, AWS and HashiCorp certifications; five awards |
+| Career Journey | Timeline from Real Image (2011) to Cognizant, rendered from `data/experience.json` |
+| Featured Projects | Case studies with a TL;DR, approach, architecture, trade-offs and outcomes |
+| AI Lab | Personal experiments: local LLMs, agents, open-model evaluations |
+| Dory | A small chatbot fish that answers questions about Hari from the portfolio's own facts |
 
 ---
 
-## 🛣️ Roadmap
+## How it's built
 
-### Phase 1 — Foundation
-
-- [x] Project structure
-- [x] Responsive HTML layout
-- [ ] Modern landing page
-- [ ] Navigation
-- [ ] Hero section
-
----
-
-### Phase 2 — Professional Identity
-
-- [ ] About
-- [ ] Mission
-- [ ] Career Highlights
-- [ ] Engineering Philosophy
-
----
-
-### Phase 3 — Experience
-
-- [ ] Interactive career timeline
-- [ ] Enterprise achievements
-- [ ] Technical leadership
-
----
-
-### Phase 4 — Projects
-
-Featured engineering projects including:
-
-- OpenClaw
-- Job Apply Assist
-- Local AI Lab
-- Cloud Automation
-- AI Experiments
-
----
-
-### Phase 5 — AI Lab
-
-A dedicated section documenting:
-
-- Local LLM setup
-- Ollama
-- Open WebUI
-- AI agents
-- Automation workflows
-- Experiments
-
----
-
-### Phase 6 — Resume Center
-
-Multiple recruiter-focused resumes:
-
-- Cloud Architect
-- Platform Engineer
-- DevOps Engineer
-- AI Infrastructure Engineer
-- Technical Account Manager
-
----
-
-### Phase 7 — Meet Dory ✅ (shipped)
-
-Dory is the little animated fish living on this site — a bit forgetful, so she
-only ever repeats what Hari's portfolio actually says. She answers questions
-using **retrieval over his portfolio knowledge**, optionally sharpened by
-an open LLM (GPT-OSS 120B) on Groq's free tier.
-
-How it works:
+- **No framework, no bundler, no build step.** Plain HTML, CSS and ES modules.
+- **Content is data.** `data/experience.json`, `data/projects.json` and
+  `data/dory-knowledge.json` drive the page; editing a role or a case study is a
+  JSON change.
+- **DOM built with `createElement`/`textContent`**, never string-interpolated HTML.
+- **Accessible by default:** keyboard navigation, focus styles, reduced-motion support.
 
 ```
-visitor question ──► TF-IDF retrieval over data/dory-knowledge.json
-                        │
-              top 4 passages + strict system prompt
-                        │
-           Groq API (OpenAI-compatible browser call)
-                        │
-        answer ◄── or, on any API failure/quota limit,
-                   the retrieved passages shown verbatim
-```
-
-- Zero dependencies, no backend server.
-- Without an API key (or if quota runs out), Dory still works in
-  **retrieval mode** — she shows the matching knowledge chunks directly.
-
-#### Enable LLM answers (deploy-time injection)
-
-The key never lives in the repo — GitHub Push Protection would (rightly)
-block it, and public history is forever. Instead the deploy workflow injects
-it at build time:
-
-1. Create a free key at [console.groq.com/keys](https://console.groq.com/keys)
-   (starts with `gsk_`). Free tier, no card, nothing to bill.
-2. Repo **Settings → Secrets and variables → Actions** → add
-   `DORY_GROQ_API_KEY`.
-3. Done. `.github/workflows/deploy.yml` swaps the `__DORY_API_KEY__`
-   placeholder in `js/dory.js` during every deploy. Rotation = update the
-   secret and re-run.
-
-Local testing without touching tracked files:
-
-```js
-localStorage.setItem("doryKey", "<your gsk_… key>");
-```
-
-> Note: the built site ships a client-side key by design (static hosting).
-> The free-tier ceiling is the safety net: worst case someone burns Dory's
-> daily quota and she gracefully degrades to retrieval mode.
-> To edit what Dory knows, update `data/dory-knowledge.json`.
-
----
-
-## 🏛️ Project Structure
-
-```
-meeturglider.github.io
-│
-├── assets/
-│   ├── icons/
-│   ├── images/
-│   └── resume.pdf
-│
-├── css/
-│   └── styles.css
-│
-├── js/
-│   └── script.js
-│
-├── data/
-│   ├── projects.json
-│   ├── experience.json
-│   ├── certifications.json
-│   └── skills.json
-│
-├── index.html
-└── README.md
+index.html
+css/        styles.css (base), timeline.css, projects.css, dory.css,
+            personal/site.css (site-specific overrides and polish)
+js/         main.js (entry), ui.js, dom.js, experience.js, projects.js,
+            dory.js (chatbot), tracker.js (visit counter)
+data/       experience.json, projects.json, dory-knowledge.json
+assets/     resume.pdf, og-card.png, Images/, logos/, fonts/
+tracker/    Cloudflare Worker: visit stats, guestbook notes, Dory's /chat proxy
 ```
 
 ---
 
-## 🎨 Design Principles
+## Dory
 
-The website is intentionally designed to be:
-
-- Minimal
-- Fast
-- Mobile-first
-- Accessible
-- Recruiter-friendly
-- Story-driven
-
-Inspired by:
-
-- Apple
-- Vercel
-- Linear
-- GitHub
-
----
-
-## 🧩 Engineering Philosophy
-
-I believe the best engineering is invisible.
-
-Well-designed platforms should be:
-
-- Secure by default
-- Highly automated
-- Observable
-- Reliable
-- Scalable
-
-My passion is building systems that remove operational complexity and allow engineers to focus on solving meaningful problems.
-
----
-
-## 🌐 Ecosystem
-
-Hari.is-a.dev is part of a larger engineering ecosystem.
+Dory answers from `data/dory-knowledge.json` only:
 
 ```
-                   Hari.is-a.dev
-                      │
-        ┌─────────────┼─────────────┐
-        │             │             │
-        ▼             ▼             ▼
-
- Job Apply Assist   OpenClaw     Local AI Lab
-
-        │             │             │
-
- ATS Optimization  Telegram AI   Ollama
- Resume Builder    Automation    Open WebUI
- Career Analytics  Workflows     LLM Experiments
+question ──► keyword retrieval (TF-IDF) in the browser
+                 │  top passages (or a default summary set if nothing matches)
+                 ▼
+         Cloudflare Worker /chat ──► Groq (GPT-OSS 120B)
+                 │  worker holds the API key, prompt, model and rate limit
+                 ▼
+answer ◄── or, if anything fails, the matching passages shown as-is
 ```
 
----
+- The browser sends only the question and passage ids; the worker looks the ids
+  up in the published knowledge file, so the endpoint can't be used as a
+  general-purpose chatbot.
+- No API key ever ships to the browser.
+- To change what Dory knows, edit `data/dory-knowledge.json`.
 
-## 🚀 Future Vision
-
-The long-term vision is to evolve this website into a living engineering platform.
-
-Future enhancements include:
-
-- AI-powered portfolio assistant (Dory)
-- Dynamic project rendering
-- Interactive architecture diagrams
-- Engineering blog
-- Automated project updates
-- GitHub activity integration
-- Resume generation
-- AI-assisted recruiter experience
+Worker setup, secrets and local development: see [tracker/README.md](tracker/README.md).
 
 ---
 
-## 🛠️ Built With
+## Privacy
 
-- HTML5
-- CSS3
-- JavaScript
-- GitHub Pages
-
-Future additions may include:
-
-- JSON-driven content
-- SVG animations
-- Mermaid diagrams
-- Lightweight APIs
-- AI integrations
+The tracker counts visits at city level with a first-party cookie for repeat
+visits. It stores no names, emails or raw IP addresses (only a truncated hash).
+Guestbook notes left through Dory are visible only to the site owner.
 
 ---
 
-## 📬 Connect
+## Deploy
 
-🌐 Portfolio  
-https://hari.is-a.dev
-
-💼 LinkedIn  
-https://linkedin.com/in/pnhari
-
-🐙 GitHub  
-https://github.com/meeturglider
+Every push to `main` publishes the site to GitHub Pages
+(`.github/workflows/deploy.yml`). The `tracker/` folder is excluded from the
+published site and deployed separately with `npm run deploy`.
 
 ---
 
-## ⭐ Current Status
+## Connect
 
-🚧 Portfolio v2 is actively under development.
-
-Each sprint focuses on one production-quality improvement, following a Git-based engineering workflow.
-
----
-
-> *"Build systems that make engineers happier."*
-
-# meeturglider.github.io
+- Portfolio: https://hari.is-a.dev
+- LinkedIn: https://linkedin.com/in/pnhari
+- GitHub: https://github.com/meeturglider
