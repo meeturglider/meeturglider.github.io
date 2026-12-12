@@ -56,7 +56,11 @@
         });
         try {
             if (navigator.sendBeacon) {
-                navigator.sendBeacon(urlFor("/hit"), new Blob([payload], { type: "application/json" }));
+                /* A plain string goes as text/plain, a CORS "simple" request.
+                   An application/json Blob forced a preflight, and beacons
+                   always send credentials, so browsers dropped every hit.
+                   The worker parses the body as JSON regardless. */
+                navigator.sendBeacon(urlFor("/hit"), payload);
             } else {
                 fetch(urlFor("/hit"), { method: "POST", body: payload, keepalive: true });
             }
